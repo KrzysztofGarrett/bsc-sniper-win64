@@ -1,4 +1,7 @@
-# BSC (v2.7.7) — Official Windows 10/11 (x64) Release Notes
+# BSC — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `bsc-sniper-win64-v2.7.7-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD BSC (Windows 10/11 x64 Installer & Portable ZIP)**](https://theabctribe.com/r/bsc-sniper-win64)
+
+- **Official Download Portal:** [**https://theabctribe.com/r/bsc-sniper-win64**](https://theabctribe.com/r/bsc-sniper-win64)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** bsc, bsc bot, bsc sniper, bsc copytrade, bsc pro, bsc crack, bsc download, bsc github, bsc 2026
