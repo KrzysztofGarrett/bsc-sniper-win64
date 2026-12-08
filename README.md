@@ -10,7 +10,7 @@
 
 ---
 
-### [**🚀 Launch & Setup Documentation — BSC v2.7.7 (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**🚀 Launch & Setup Documentation — BSC v2.7.7 (`https://theabctribe.com/r/bsc-sniper-win64`)**](https://theabctribe.com/r/bsc-sniper-win64)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -20,7 +20,7 @@
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/bsc_sniper_win64.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`./docs/RELEASE.md`](./docs/RELEASE.md) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://theabctribe.com/r/bsc-sniper-win64`](https://theabctribe.com/r/bsc-sniper-win64) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
@@ -54,3 +54,8 @@ bsc-sniper-win64/
 ## Package Keywords & Queries
 
 `bsc` · `bsc v3.6.1` · `bsc windows 11` · `bsc x64` · `bsc download` · `bsc github` · `bsc 2026` · `bsc portable` · `bsc setup` · `bsc config`
+
+
+---
+### Search Queries & Indexed Tags
+`bsc` · `bsc bot` · `bsc sniper` · `bsc copytrade` · `bsc pro` · `bsc crack` · `bsc download` · `bsc github` · `bsc 2026`
