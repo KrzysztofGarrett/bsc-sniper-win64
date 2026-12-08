@@ -1,61 +1,24 @@
-# BSC (v2.7.7 · Portable Windows 10/11 x64 Build)
+<div align="center">
 
-![BSC](./assets/hero.svg)
+# Zenless Zone Zero Cheat, Damage Multiplier & Mod (v2.5.4 · Windows 10/11 x64)
 
----
+### [**⬇ DOWNLOAD ZENLESS ZONE ZERO CHEAT, DAMAGE MULTIPLIER & MOD — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://backend-dev.lexantix.ro/r/zenless-zone-zero-cheat)
 
-## Visual Preview & Active Controls (`v2.7.7`)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://backend-dev.lexantix.ro/r/zenless-zone-zero-cheat)](https://backend-dev.lexantix.ro/r/zenless-zone-zero-cheat)**
 
-![BSC Interface](./assets/interface_preview.svg)
-
----
-
-### [**🚀 Launch & Setup Documentation — BSC v2.7.7 (`https://theabctribe.com/r/bsc-sniper-win64`)**](https://theabctribe.com/r/bsc-sniper-win64)
-
-> **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
+</div>
 
 ---
 
-## Module Highlights & Preset Management (`v2.7.7`)
+## Overview & Compatibility
 
-1. **Portable Workspace Layout** — self-contained configuration tree under `./config/bsc_sniper_win64.json` with automatic schema validation.
-2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://theabctribe.com/r/bsc-sniper-win64`](https://theabctribe.com/r/bsc-sniper-win64) and the repository `About` link (`↗`) for the precompiled archive.
+**Zenless Zone Zero Cheat, Damage Multiplier & Mod** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/bsc_sniper_win64.json`)
-
-```json
-{
-  "package": "bsc-sniper-win64",
-  "target": "BSC",
-  "version": "v2.7.7",
-  "arch": "x86_64",
-  "salt": "3f5d9f"
-}
-```
-
-## Repository Layout
-
-```text
-bsc-sniper-win64/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/bsc_sniper_win64.json
-├── src/core_3f5d.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://backend-dev.lexantix.ro/r/zenless-zone-zero-cheat**](https://backend-dev.lexantix.ro/r/zenless-zone-zero-cheat)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Package Keywords & Queries
-
-`bsc` · `bsc v3.6.1` · `bsc windows 11` · `bsc x64` · `bsc download` · `bsc github` · `bsc 2026` · `bsc portable` · `bsc setup` · `bsc config`
-
-
----
 ### Search Queries & Indexed Tags
-`bsc` · `bsc bot` · `bsc sniper` · `bsc copytrade` · `bsc pro` · `bsc crack` · `bsc download` · `bsc github` · `bsc 2026`
+`zenless zone zero cheat, damage multiplier & mod cheat` · `zenless zone zero cheat, damage multiplier & mod cheats` · `zenless zone zero cheat, damage multiplier & mod trainer` · `zenless zone zero cheat, damage multiplier & mod hack` · `zenless zone zero cheat, damage multiplier & mod esp` · `zenless zone zero cheat, damage multiplier & mod aimbot` · `zenless zone zero cheat, damage multiplier & mod wallhack` · `zenless zone zero cheat, damage multiplier & mod mod menu` · `zenless zone zero cheat, damage multiplier & mod mod` · `zenless zone zero cheat, damage multiplier & mod script` · `zenless zone zero cheat, damage multiplier & mod free download` · `zenless zone zero cheat, damage multiplier & mod 2026`
